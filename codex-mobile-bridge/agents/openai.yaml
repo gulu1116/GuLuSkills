@@ -1,0 +1,4 @@
+interface:
+  display_name: "Codex 手机续聊"
+  short_description: "搭建、维护手机网页任务台，连接官方桌面 Codex 并续聊原会话"
+  default_prompt: "使用 $codex-mobile-bridge 检查或搭建手机入口，让手机网页能够继续电脑上官方 Codex 的原会话。"
