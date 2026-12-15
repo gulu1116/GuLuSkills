@@ -17,8 +17,9 @@
 | [Codex 手机续聊](codex-mobile-bridge/README.md) | `codex-mobile-bridge` | 搭建和维护网页任务台，支持在手机上继续 Codex 桌面会话或新建任务。 |
 
 
-## [项目从 0 到 1 · project-from-zero](project-from-zero/README.md)
+## 从 0 到 1 搭建一个项目
 
+[项目从 0 到 1 · project-from-zero](project-from-zero/README.md)
 
 **用项目文档统筹从 0 到 1 的开发。** 先完成整个项目的设计和规划，再按计划分阶段开发、验收和交付。
 
@@ -37,7 +38,8 @@
 
 也支持多 Agent 的环境中，可以一次说明项目目标、验收标准和执行范围，由主 Agent 通过 project-orchestrator 统筹。各 Agent 按总体规划分工，独立的模块可以并行设计和开发。主 Agent 负责协调跨模块依赖、安排独立审查，并组织联调验收。
 
-## [代码重构与精简 · refactor](refactor/README.md)
+## 代码精简重构
+[代码重构与精简 · refactor](refactor/README.md) 对shi山/过度设计/存在大量冗余逻辑的代码进行精简重构
 
 同一条业务规则分散在多个模块里，每次调整都要改好几处，稍有遗漏就会导致各处行为不一致。refactor 帮助开发者找出并消除这类重复逻辑，在保留原有功能、对外接口和必要安全检查的前提下，降低后续维护成本。
 
